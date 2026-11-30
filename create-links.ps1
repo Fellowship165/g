@@ -43,5 +43,5 @@ try {
 }
 catch {
     Write-Host "Terjadi kesalahan:"
-    Write-Host $_.Exception.Message
+    Write-Host $_.Exception.Message sk_kywEHH2nXndVFKK
 }
